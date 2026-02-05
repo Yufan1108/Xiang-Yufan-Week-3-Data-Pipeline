@@ -1,0 +1,68 @@
+============================================================
+Data Quality Report
+Generated: 2025-02-03 12:00:00
+============================================================
+
+Total records: 5
+
+[Validation Summary]
+  Records validated: 5
+  Passed: 2
+  Failed: 3
+  Pass rate: 40.00%
+  Total errors: 5
+  Total warnings: 0
+
+  Errors by field:
+    - title: 3
+    - id: 1
+    - url: 1
+
+[Field Statistics]
+  id:
+    - count: 5
+    - non_empty: 4
+    - empty: 1
+    - sample: 1
+  title:
+    - count: 5
+    - non_empty: 3
+    - empty: 2
+    - sample: First Article
+  description:
+    - count: 5
+    - non_empty: 5
+    - empty: 0
+    - sample: This is a description with HTML
+  url:
+    - count: 5
+    - non_empty: 5
+    - empty: 0
+    - sample: https://example.com/page
+  created_at:
+    - count: 5
+    - non_empty: 5
+    - empty: 0
+    - sample: 2024-02-15
+  updated_at:
+    - count: 5
+    - non_empty: 4
+    - empty: 1
+    - sample: 2024-03-15
+  content:
+    - count: 5
+    - non_empty: 4
+    - empty: 1
+    - sample: Body content with extra spaces.
+
+[Invalid Record Details] (first 20)
+  Record index 2:
+    - title: Required field missing or empty
+    - url: Invalid URL format
+  Record index 3:
+    - id: Required field missing or empty
+    - title: Required field missing or empty
+  Record index 4:
+    - title: Length 313 exceeds max allowed 200
+
+============================================================

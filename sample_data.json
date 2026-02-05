@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "title": "  First Article  ",
+    "description": "<p>This is a <strong>description with HTML</strong></p>",
+    "url": "  HTTPS://Example.COM/Page  ",
+    "created_at": "2024/02/15",
+    "updated_at": "15-03-2024",
+    "content": "Body content with   extra   spaces."
+  },
+  {
+    "id": 2,
+    "title": "Second Article",
+    "description": "Plain text description",
+    "url": "https://www.valid-url.com/article/123",
+    "created_at": "2024-05-01",
+    "updated_at": "2024-05-02",
+    "content": "Normal content"
+  },
+  {
+    "id": 3,
+    "title": "",
+    "description": "Record with missing title",
+    "url": "not-a-valid-url",
+    "created_at": "02/28/2024",
+    "updated_at": "20240229",
+    "content": ""
+  },
+  {
+    "description": "Record missing id and title",
+    "url": "https://api.example.com",
+    "created_at": "2024.12.01",
+    "content": "Only partial fields"
+  },
+  {
+    "id": 5,
+    "title": "Very long titlexxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "description": "Description",
+    "url": "http://localhost:8080",
+    "created_at": "2024-01-01",
+    "content": "Content"
+  }
+]
